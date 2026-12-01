@@ -7,7 +7,7 @@ h1 {
     font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
 }
 
-p {
+.p {
     max-width: 800px;
     margin: 24px auto;
     padding: 20px 24px;
@@ -17,9 +17,8 @@ p {
     text-align: left;
     color: #3d4652;
     background: #f8fafc;
-    border-left: 4px solid #5a86ad;
-    border-radius: 8px;
-    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+    border-radius: 3px;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0);
 }
 body {
     min-height: 100vh;
@@ -53,4 +52,33 @@ body::before {
 .fuente {
     font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
     font-style: italic;
+}
+.imagen {
+    text-align: end;
+    width: 500px;
+    height: 400px;
+    display: flex;
+    margin-bottom: 200px;
+}
+.texto {
+    float: left;
+    margin-top: 20px auto;
+    margin-left: 105px;
+    margin-right: 60px;
+    margin-bottom: 0px;
+    width: 700px;
+    height: 100px;
+    font-size: 20px
+}
+.evidencias {
+    float: right;
+    margin: 40px;
+}
+.titulos {
+    margin: 30px
+
+}
+.imagen2 {
+    height: 300px;
+    width: 500px;
 }
