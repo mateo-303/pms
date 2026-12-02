@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FRONT PAGE COMUNICACIONES</title>
+    <link rel="stylesheet" href="introduccion.css">
+    <link rel="stylesheet" href="css/bootstrap.min.css" media="screen">
+</head>
+<body>
+    <h1>Introduccion</h1>
+    <nav aria-label="Secciones de comunicaciones">
+        <ol class="nav nav-pills nav-pills-vertical">
+            <li class="nav-item">
+                <button type="button" class="nav-link active" aria-current="page" aria-expanded="true" aria-controls="seccion-introduccion">Introduccion</button>
+            </li>
+            <li class="nav-item">
+                <button type="button" class="nav-link" aria-expanded="false" aria-controls="seccion-tipos">Tipos De Comunicacion</button>
+                
+            </li>
+            <li class="nav-item">
+                <button type="button" class="nav-link" aria-expanded="false" aria-controls="seccion-reflexion-tipos">Reflexion de Tipos de comunicacion</button>
+                <div id="seccion-reflexion-tipos" class="accordion-panel" hidden></div>
+            </li>
+            <li class="nav-item">
+                <button type="button" class="nav-link" aria-expanded="false" aria-controls="seccion-evidencias">Evidencias</button>
+                <div id="seccion-evidencias" class="accordion-panel" hidden></div>
+            </li>
+            <li class="nav-item">
+                <button type="button" class="nav-link" aria-expanded="false" aria-controls="seccion-descripciones">Descripciones</button>
+                <div id="seccion-descripciones" class="accordion-panel" hidden></div>
+            </li>
+            <li class="nav-item">
+                <button type="button" class="nav-link" aria-expanded="false" aria-controls="seccion-reflexiones-integrantes">Reflexiones de los integrantes</button>
+                <div id="seccion-reflexiones-integrantes" class="accordion-panel" hidden></div>
+            </li>
+        </ol>
+        <div class="tab-content" id="myTabContent">
+            <div id="seccion-tipos" class="accordion-panel" hidden>
+                <ul>
+                    <li><strong>Comunicación asertiva:</strong> expresa ideas, opiniones y sentimientos de manera clara y respetuosa, defendiendo los propios derechos sin perjudicar a los demás.</li>
+                    <li><strong>Comunicación agresiva:</strong> expresa opiniones o necesidades de forma dominante, irrespetuosa o intimidante, sin considerar los sentimientos de los demás.</li>
+                    <li><strong>Comunicación pasiva:</strong> evita expresar opiniones, necesidades o desacuerdos por miedo al conflicto o al rechazo.</li>
+                    <li><strong>Comunicación pasivo-agresiva:</strong> expresa el descontento de manera indirecta, mediante sarcasmos, indirectas o actitudes de indiferencia.</li>
+                    <li><strong>Comunicación manipuladora:</strong> busca influir en las decisiones de otras personas mediante engaños, culpa o presión emocional para obtener un beneficio propio.</li>
+                </ul>
+            </div>
+            <div id="seccion-introduccion" class="accordion-panel">
+                <ul>
+                    <li><strong>Definición:</strong> La comunicación es el proceso mediante el cual intercambiamos información, ideas y sentimientos.</li>
+                    <li><strong>Importancia:</strong> Existen muchas formas de comunicarnos, por lo que es importante hacerlo de manera clara y respetuosa. Una buena comunicación evita malentendidos, reduce conflictos y ayuda a expresar con claridad lo que pensamos o sentimos.</li>
+                    <li><strong>Beneficios:</strong> Además, fortalece la confianza y la empatía en las relaciones familiares y de amistad. Facilita el trabajo en equipo, permite coordinar tareas, resolver problemas y alcanzar metas comunes de forma eficiente.</li>
+                    <li><strong>Aplicaciones:</strong> También nos ayuda a transmitir conocimientos y experiencias, pedir ayuda, establecer límites y defender nuestros derechos con respeto.</li>
+                    <li><strong>Conclusión:</strong> Comunicarnos bien consiste en expresar los mensajes con claridad y saber escuchar. Esto es fundamental en muchas áreas de nuestra vida.</li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <script>
+        document.querySelectorAll('.nav-pills .nav-link').forEach(function (button) {
+            button.addEventListener('click', function () {
+                var panel = document.getElementById(button.getAttribute('aria-controls'));
+                var isExpanded = button.getAttribute('aria-expanded') === 'true';
+
+                document.querySelectorAll('.nav-pills .nav-link').forEach(function (item) {
+                    item.classList.remove('active');
+                    item.removeAttribute('aria-current');
+                    item.setAttribute('aria-expanded', 'false');
+                    document.getElementById(item.getAttribute('aria-controls')).hidden = true;
+                });
+
+                if (!isExpanded) {
+                    button.classList.add('active');
+                    button.setAttribute('aria-current', 'page');
+                    button.setAttribute('aria-expanded', 'true');
+                    panel.hidden = false;
+                }
+            });
+        });
+    </script>
+</body>
